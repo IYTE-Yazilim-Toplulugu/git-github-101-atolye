@@ -18,3 +18,5 @@ Adım adım rehber için [CONTRIBUTING.md](CONTRIBUTING.md) dosyasını okuyun.
 Bu repo bir eğitim projesidir. Amacı:
 - Fork, clone, branch, commit, push, PR akışını uygulamalı öğrenmek
 - Gerçek bir GitHub projesine katkıda bulunma deneyimi yaşamak
+
+- ls
